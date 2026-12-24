@@ -12,7 +12,7 @@ class IzyCloudAPI:
         self.username = username
         self.password = password
         self.session = session
-        self.base_url = "http://application.izypowercloud.fr/photo_voltaic/api"
+        self.base_url = "https://application.izypowercloud.fr/photo_voltaic/api"
         self.token = None
         self.timeout = aiohttp.ClientTimeout(total=15)
         
